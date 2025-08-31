@@ -1,0 +1,15 @@
+2025-08-31 17:38:22 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\SeleniumProjects\MyProject\CrossBrowserTesting.xml"
+2025-08-31 17:38:22 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\SeleniumProjects\MyProject\CrossBrowserTesting.xml
+
+2025-08-31 17:38:39 [TestNG-tests-1] INFO  testCases.TC02_RegisterTest - *** Starting TC02_RegisterTest ***
+2025-08-31 17:38:41 [TestNG-tests-1] INFO  testCases.TC02_RegisterTest - *** Login Page Displayed ***
+2025-08-31 17:38:42 [TestNG-tests-1] INFO  testCases.TC02_RegisterTest - *** Register Page Displayed ***
+2025-08-31 17:38:44 [TestNG-tests-3] INFO  testCases.TC02_RegisterTest - *** Starting TC02_RegisterTest ***
+2025-08-31 17:38:45 [TestNG-tests-1] INFO  testCases.TC02_RegisterTest - *** User is Created ***
+2025-08-31 17:38:47 [TestNG-tests-3] INFO  testCases.TC02_RegisterTest - *** Login Page Displayed ***
+2025-08-31 17:38:47 [TestNG-tests-3] INFO  testCases.TC02_RegisterTest - *** Register Page Displayed ***
+2025-08-31 17:38:55 [TestNG-tests-1] ERROR testCases.TC02_RegisterTest - Test Failed
+2025-08-31 17:38:55 [TestNG-tests-1] DEBUG testCases.TC02_RegisterTest - Debug logs..
+2025-08-31 17:38:57 [TestNG-tests-3] ERROR testCases.TC02_RegisterTest - Test Failed
+2025-08-31 17:38:57 [TestNG-tests-3] DEBUG testCases.TC02_RegisterTest - Debug logs..
